@@ -14,3 +14,5 @@ mods.thaumcraft.Aspects.set(<witchery:ingredient:21>, "venenum 1, mortuus 1, her
 
 mods.thaumcraft.Aspects.set(<witchery:wolfhead:0>, "mortuus 4, spiritus 4, bestia 4, terra 4"); // Wolf Head
 mods.thaumcraft.Aspects.set(<witchery:wolfhead:1>, "mortuus 4, spiritus 4, bestia 4, infernus 4"); // Hellhound Head
+
+mods.thaumcraft.Aspects.set(<witchery:witchhand>, "humanus 3, corpus 3, praecantatio 2, perditio 1"); // Witches Hand
