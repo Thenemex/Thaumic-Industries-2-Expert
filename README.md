@@ -6,15 +6,15 @@ More information about downloads and everything here on the CurseForge page : ht
 
 Reporting bugs & problems here on GitHub : https://github.com/Thenemex/Thaumic-Industries-2-Expert/issues
 
-Link to the RDG discord server : https://discord.gg/fpD6DzKFSh
+Link to the discord server : https://discord.gg/pZQjSNjD9c
 
 ## Helpers, Authors & Content Creators
-Project currenlty leaded by Thenemex, inside of RoughDayGames development group.
+Project currenlty leaded by Thenemex.
 
 Founders of the pack :
  - Thenemex, NexWiz and AQUOI-LORDE
 
-Huge thanks to both active and retired members of the Testing team, sharing their in-game experience, and their ideas that got implemented to the pack :
+Huge thanks to members of the legacy Testing team, sharing their in-game experience and for their ideas that got implemented to the pack :
 - Arctic_Howler, MinilinkMask, NotSenna, buchi0
 - Apfiz, sleeping_reaper, Vatko
 
