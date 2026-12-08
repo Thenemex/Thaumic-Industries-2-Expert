@@ -21,10 +21,12 @@
 # Maleficia & misc patches
 
 ## Mods updated :
-- Armored Arms, Witching Gadgets
+- Armored Arms, TC4Patched, Witching Gadgets
 
 ## Bugs patched :
-- The Sauna Stone used to not give the Warp Ward effect when standing near it 
+- Node Tracker Compass used to disappear when riding a horse
+- Sauna Stone used to not give the Warp Ward effect when standing near it
+- IE Crusher used to not be able to fill a double chest from its single output
 
 ## Installation instructions :
 - Instructions can be found in the modpack description, in the spoiler at the beginning of the page
