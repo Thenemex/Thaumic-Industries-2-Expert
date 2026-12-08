@@ -18,7 +18,7 @@
 
 
     3.1.3.8
-# Maleficia & misc patches
+# Obscura & misc patches
 
 ## Mods updated :
 - Armored Arms, Gadomancy, JarJar, TC4Patched, Thaumic Horizons, Witching Gadgets
