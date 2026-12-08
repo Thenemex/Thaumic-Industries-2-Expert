@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Thaumic Industries - Java 25 Edition",
-  "version": "2.4.4",
+  "version": "3.1.3.8",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -37,6 +37,12 @@
     {
       "projectID": 280824,
       "fileID": 2707995,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 688894,
+      "fileID": 8932601,
       "required": true,
       "isLocked": false
     },
@@ -89,14 +95,14 @@
       "isLocked": false
     },
     {
-      "projectID": 998880,
-      "fileID": 8907600,
+      "projectID": 1331377,
+      "fileID": 10042264,
       "required": true,
       "isLocked": false
     },
     {
-      "projectID": 746280,
-      "fileID": 5492860,
+      "projectID": 677782,
+      "fileID": 8125364,
       "required": true,
       "isLocked": false
     },
@@ -119,8 +125,8 @@
       "isLocked": false
     },
     {
-      "projectID": 961344,
-      "fileID": 7987068,
+      "projectID": 1489792,
+      "fileID": 10092415,
       "required": true,
       "isLocked": false
     },
@@ -161,12 +167,6 @@
       "isLocked": false
     },
     {
-      "projectID": 231061,
-      "fileID": 3634109,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 60329,
       "fileID": 2214316,
       "required": true,
@@ -181,6 +181,12 @@
     {
       "projectID": 237407,
       "fileID": 2282681,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 746280,
+      "fileID": 5492860,
       "required": true,
       "isLocked": false
     },
@@ -209,14 +215,20 @@
       "isLocked": false
     },
     {
-      "projectID": 1579928,
-      "fileID": 8274339,
+      "projectID": 1297690,
+      "fileID": 10124596,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 69162,
       "fileID": 2388750,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 782158,
+      "fileID": 8905539,
       "required": true,
       "isLocked": false
     },
@@ -269,6 +281,12 @@
       "isLocked": false
     },
     {
+      "projectID": 998880,
+      "fileID": 8907600,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 228839,
       "fileID": 2247215,
       "required": true,
@@ -289,6 +307,12 @@
     {
       "projectID": 285789,
       "fileID": 2531565,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 961344,
+      "fileID": 7987068,
       "required": true,
       "isLocked": false
     },
@@ -341,12 +365,6 @@
       "isLocked": false
     },
     {
-      "projectID": 688894,
-      "fileID": 8932601,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 242106,
       "fileID": 2933973,
       "required": true,
@@ -365,8 +383,8 @@
       "isLocked": false
     },
     {
-      "projectID": 688899,
-      "fileID": 8941793,
+      "projectID": 1215676,
+      "fileID": 9738593,
       "required": true,
       "isLocked": false
     },
@@ -379,12 +397,6 @@
     {
       "projectID": 250398,
       "fileID": 5507281,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 782158,
-      "fileID": 8905539,
       "required": true,
       "isLocked": false
     },
@@ -415,12 +427,6 @@
     {
       "projectID": 361579,
       "fileID": 4271867,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1215676,
-      "fileID": 8270417,
       "required": true,
       "isLocked": false
     },
@@ -491,6 +497,12 @@
       "isLocked": false
     },
     {
+      "projectID": 688899,
+      "fileID": 8941793,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 746279,
       "fileID": 8926425,
       "required": true,
@@ -539,6 +551,12 @@
       "isLocked": false
     },
     {
+      "projectID": 227914,
+      "fileID": 10066986,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 1594920,
       "fileID": 9396187,
       "required": true,
@@ -547,12 +565,6 @@
     {
       "projectID": 226082,
       "fileID": 2244334,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 677782,
-      "fileID": 8125364,
       "required": true,
       "isLocked": false
     },
@@ -583,12 +595,6 @@
     {
       "projectID": 285742,
       "fileID": 2614474,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1518812,
-      "fileID": 8057692,
       "required": true,
       "isLocked": false
     },
@@ -625,6 +631,12 @@
     {
       "projectID": 223094,
       "fileID": 2210792,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1518812,
+      "fileID": 9972344,
       "required": true,
       "isLocked": false
     },
@@ -707,8 +719,20 @@
       "isLocked": false
     },
     {
+      "projectID": 988067,
+      "fileID": 8419617,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 1390553,
       "fileID": 7557519,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1579928,
+      "fileID": 8274339,
       "required": true,
       "isLocked": false
     },
@@ -721,6 +745,12 @@
     {
       "projectID": 231755,
       "fileID": 2255467,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 231061,
+      "fileID": 9064004,
       "required": true,
       "isLocked": false
     },
@@ -791,12 +821,6 @@
       "isLocked": false
     },
     {
-      "projectID": 988067,
-      "fileID": 8419617,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 224301,
       "fileID": 2281145,
       "required": true,
@@ -805,18 +829,6 @@
     {
       "projectID": 60331,
       "fileID": 2281387,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 227914,
-      "fileID": 8907480,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1297690,
-      "fileID": 9723408,
       "required": true,
       "isLocked": false
     },
@@ -841,18 +853,6 @@
     {
       "projectID": 228525,
       "fileID": 2278984,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1489792,
-      "fileID": 8976132,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1331377,
-      "fileID": 8840716,
       "required": true,
       "isLocked": false
     },
