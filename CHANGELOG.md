@@ -21,7 +21,7 @@
 # Maleficia & misc patches
 
 ## Mods updated :
-- Armored Arms, JarJar, TC4Patched, Thaumic Horizons, Witching Gadgets
+- Armored Arms, Gadomancy, JarJar, TC4Patched, Thaumic Horizons, Witching Gadgets
 
 ## Bugs patched :
 - Node Tracker Compass used to disappear when riding a horse
