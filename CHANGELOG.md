@@ -21,7 +21,10 @@
 # Maleficia & misc patches
 
 ## Mods updated :
-- Armored Arms
+- Armored Arms, Witching Gadgets
+
+## Bugs patched :
+- The Sauna Stone used to not give the Warp Ward effect when standing near it 
 
 ## Installation instructions :
 - Instructions can be found in the modpack description, in the spoiler at the beginning of the page
