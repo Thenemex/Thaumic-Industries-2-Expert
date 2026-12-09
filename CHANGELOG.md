@@ -17,11 +17,28 @@
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 
+    3.1.3.9
+# No more craters
+
+## Expert changes :
+- Enderminis won't aggro on creepers anymore
+
+## Installation instructions :
+- Instructions can be found in the modpack description, in the spoiler at the beginning of the page
+
+## Server pack :
+- Available via renting at [Wabbanode](https://www.wabbanode.com/affiliate/thaumic2expert) for automatic setup
+- A guide is present on the [Discord](https://discord.gg/pZQjSNjD9c) server for manual installation
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
     3.1.3.8
 # Obscura & misc patches
 
 ## Mods updated :
-- Armored Arms, Gadomancy, JarJar, TC4Patched, Thaumic Horizons, Witching Gadgets
+- Armored Arms, Gadomancy, JarJar, Tainted Magic, TC4Patched, Thaumic Horizons, Witching Gadgets
 
 ## Bugs patched :
 - Node Tracker Compass used to disappear when riding a horse
