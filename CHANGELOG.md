@@ -20,6 +20,13 @@
     3.1.3.9
 # No more craters
 
+## Mods updated :
+- Chronos Backups, TC4Patched
+
+## Bugs patched :
+- Tamed horses won't become hostile upon hitting them
+- Backups used to sometimes desync or not save progress
+
 ## Expert changes :
 - Enderminis won't aggro on creepers anymore
 
